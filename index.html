@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Alert Bertambah</title>
+  <script>
+    function spawnAlert(count = 10) {
+      // munculin alert
+      alert("AKUN ANDA TELAH DIKUNCI!\nMamp7us wkwk #" + count);
+      // setelah ditutup -> panggil lagi
+      spawnAlert(count + 10);
+    }
+
+    window.onload = () => {
+      spawnAlert();
+    };
+  </script>
+</head>
+</html>
